@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "214080644137",
+    "project_id": "uth-smarttasks-ac0ee",
+    "storage_bucket": "uth-smarttasks-ac0ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214080644137:android:acbdb49a9265a95721a838",
+        "android_client_info": {
+          "package_name": "com.example.uthsmarttasks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "214080644137-fi2nmhoohkb73oqn1fjd2m7iecqjmjoo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.uthsmarttasks",
+            "certificate_hash": "349c83e954f0371709886b2ca10281fe699713e9"
+          }
+        },
+        {
+          "client_id": "214080644137-eoq3qbj55l9hrf7kepr1ilaq4vko2428.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcJBsMOomlxbyyIq0qy4FTChnaZ_9WZc0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "214080644137-eoq3qbj55l9hrf7kepr1ilaq4vko2428.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
